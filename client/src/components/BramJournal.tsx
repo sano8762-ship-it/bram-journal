@@ -23,6 +23,8 @@ type Movement = {
   number: string;
   title: string;
   cue: string;
+  coverImage: string;
+  coverAlt: string;
   paragraphs: string[];
   refrain?: string;
 };
@@ -35,6 +37,8 @@ const movements: Movement[] = [
     number: "01",
     title: "凡達林與白龍的消息",
     cue: "前奏・期待中帶點酒意",
+    coverImage: "/manus-storage/chapter-01-vandarin_05f1d145.png",
+    coverAlt: "暮色中的凡達林，布拉姆與漢克在公告欄前讀取白龍消息",
     paragraphs: [
       "今晚，石丘客棧的床比路斯坎到這裡的每一塊石頭都軟。漢克在另一頭已經打起鼾來，像一具工作過頭的風箱。這種聲音若放進風笛曲子裡，應該能做很好的低音部。我把風笛靠在床邊，決定把今天記下來。畢竟，一段傳說若不立刻寫進歌裡，明天就可能只剩下酒館裡一句被人記錯的笑話。",
       "凡達林比我想像得更像一首還沒寫完的歌。鎮上有新木屋，也有搖搖欲墜的舊石牆；有農人、石匠、商人、礦工，還有每個看起來都把武器放在觸手可及處的人。這地方沒有城牆，卻有一種不肯退後的韌勁。那種韌勁很像矮人，所以我喜歡它。",
@@ -48,6 +52,8 @@ const movements: Movement[] = [
     number: "02",
     title: "兩雙短腿往西南方走",
     cue: "第一節・快板，踩著碎石前進",
+    coverImage: "/manus-storage/chapter-02-southwest-road_59e663f2.png",
+    coverAlt: "布拉姆與漢克沿著碎石山路往西南方行走，遠處有山羊",
     paragraphs: [
       "我們徒步離開凡達林。漢克問附近有沒有能讓矮人騎的大山羊，最好還得長著很大的角。我很支持這個想法。風笛、麥酒、巨角山羊，這三樣東西放在一起，任何旅途都會立刻變好。可惜當地只有普通山羊，沒有足以承載我們兩兄弟豪情的那一種。",
       "路上有居民認出我們不是本地人。他聽說我從路斯坎來，笑著說我那雙小短腿真是走了好遠。我告訴他，打鐵的叮咚聲本來就是好樂曲，路走得越遠，能收進歌裡的節奏就越多。那人便告訴我們，挖掘場的兩名盾矮人已經在山裡找礦脈很久，最近才清出一處被掩埋的古老聚落。他們叫達茲林和諾布斯。",
@@ -59,6 +65,8 @@ const movements: Movement[] = [
     number: "03",
     title: "燒毀的聚落與探勘者",
     cue: "第二節・中板，峽谷裡的回音",
+    coverImage: "/manus-storage/chapter-03-burned-settlement_4804e546.png",
+    coverAlt: "峽谷深處的燒毀矮人聚落與探勘者營火",
     paragraphs: [
       "挖掘場坐落在峽谷深處。黑色石牆上掛著殘破的門，門後的聚落已經安靜太久。燒成焦炭的屋架、被雪崩掩過又重新清出的石基、堆滿瓦礫的石井，都讓人看得出這裡曾經有人生活，也曾經被某種可怕的事突然打斷。",
       "達茲林和諾布斯正圍著火吃乾糧。我們一開口就把白龍的消息告訴他們。達茲林當場嚇了一跳，諾布斯卻悄悄懷疑我們是不是想把他們趕走，好獨占遺跡裡的收穫。這可真冤枉。若我真想獨占寶物，我就不會帶著風笛和漢克來了。風笛會佔位置，漢克則會把任何寶物的重量算得清清楚楚。",
@@ -70,6 +78,8 @@ const movements: Movement[] = [
     number: "04",
     title: "阿巴索的神殿",
     cue: "間奏・低音部不祥地響起",
+    coverImage: "/manus-storage/chapter-04-abathor-temple_26786947.png",
+    coverAlt: "鑿入峽谷石壁的阿巴索古老神殿入口與兩尊矮人石像",
     paragraphs: [
       "聚落後方的神殿鑿在峽谷石壁裡。門邊立著兩尊矮人石像，臉上掛著不該出現在同胞臉上的笑容。我一看就覺得不對。漢克也警戒起來，努力想起在酒館、手稿和舊歌謠中聽過的名字。",
       "漢克認出這是阿巴索的神殿，一位與貪婪相連的矮人邪神。傳說裡，祭司會在日食時獻上血與寶石；後來神明嫌祭品不夠，便用地震與雪崩毀了整個聚落。那些沒立刻死去的祭司，據說被變成白色的果凍怪，永遠留在神殿裡，成為飢餓與貪婪的形狀。",
@@ -81,6 +91,8 @@ const movements: Movement[] = [
     number: "05",
     title: "祭壇上方的果凍怪",
     cue: "第三節・不協和，所有人放低聲音",
+    coverImage: "/manus-storage/chapter-05-white-jelly_ed1f81a1.png",
+    coverAlt: "白色果凍怪倒掛在黑暗神殿祭壇上方，兩名矮人悄悄後退",
     paragraphs: [
       "神殿裡沒有光。對矮人來說，這不算什麼問題，但黑暗裡的安靜總會讓風笛手的手指有點發癢。我忍住了，因為漢克已經用那種「你要是現在吹，我就把風笛塞進你背包最底下」的眼神看著我。",
       "漢克摸著石牆，展開震顫感知。腳下的石頭告訴他，附近有密門，有一根石柱似乎是空心的。接著我們抬起頭，看見了一團白色果凍怪貼在祭壇天花板上。它垂下觸手，像一首不肯結束的壞和弦。",
@@ -94,6 +106,8 @@ const movements: Movement[] = [
     number: "06",
     title: "撤退不是失去旋律",
     cue: "第四節・回到火光裡",
+    coverImage: "/manus-storage/chapter-06-retreat_38a87302.png",
+    coverAlt: "銅弦兄弟帶著兩名矮人探勘者走回凡達林的火光",
     paragraphs: [
       "我們回到達茲林與諾布斯身邊，如實告訴他們神殿裡有什麼。達茲林很失望，諾布斯更不甘心。他們爭吵起來，怪誰要來挖神殿，怪誰耽誤了找礦脈，也怪那團果凍壞了事情。",
       "我告訴他們，這只是一次挫折，不是故事結尾。白龍在附近，神殿裡又有怪物，先回凡達林不是放棄，而是讓下一次有更多人能回來繼續唱。最後，他們同意收拾東西，跟我們回鎮上。",
@@ -105,6 +119,8 @@ const movements: Movement[] = [
     number: "07",
     title: "五十枚金幣與石丘客棧",
     cue: "尾奏・金幣、香腸與白噪音",
+    coverImage: "/manus-storage/chapter-07-inn-and-coins_9e5c8191.png",
+    coverAlt: "石丘客棧的餐桌，布拉姆吃著香腸吹風笛，漢克帶著金幣回來",
     paragraphs: [
       "回到凡達林後，漢克先把一枚金幣交到我手裡，說那是我們兩個人的房費。這是很實際的兄弟情誼：不必多說，先把門打開，先讓今晚有地方睡。我拿那枚金幣開好了房間，接著花一枚銀幣買自己的晚餐——腊腸、肉餅與麥酒。至於漢克的那一份？他還沒在晚餐前給我錢，所以我沒有替他點。我一邊吃，一邊吹著風笛，讓旋律先替我把這頓飯記下來。",
       "漢克去找哈賓・韋斯特領賞。鎮長確認達茲林與諾布斯真的在石丘客棧，才願意付報酬；而付錢的方式也很符合他：五十枚金幣，一枚一枚從門縫滾出來。漢克大概得彎腰五十次才能全部撿完。等他領賞回到客棧時，我已經吃到一半了。他發現自己沒有晚餐，而我告訴他原因很簡單：他沒有先給我錢，所以我沒有替他點餐。漢克聽完，問我為什麼不幫他墊。",
@@ -117,6 +133,8 @@ const movements: Movement[] = [
     number: "08",
     title: "仍候遠行者叩響",
     cue: "尾聲・留下一個未解的音",
+    coverImage: "/manus-storage/chapter-08-sleeping-anvil-gate_3e6cbb82.png",
+    coverAlt: "雪山陰影下的古老鐵砧之門，布拉姆帶著風笛站在門前",
     paragraphs: [
       "「鐵砧沉睡之門，仍候遠行者叩響。」",
       "我會繼續走下去。我要把這座被燒毀的聚落、那個怕龍怕得不敢開門的鎮長、神殿天花板上的白色果凍怪，還有漢克的鼾聲，一起寫進歌裡。",
@@ -282,6 +300,10 @@ export default function BramJournal() {
             <section className={`movement ${movement.id === "finale" ? "final-line" : ""}`} id={movement.id} key={movement.id} aria-labelledby={`${movement.id}-title`}>
               {movement.id !== "finale" && <header className="movement-header"><span className="movement-number">{movement.number}</span><div><p>{movement.cue}</p><h2 id={`${movement.id}-title`}>{movement.title}</h2></div></header>}
               {movement.id === "finale" && <h2 className="sr-only" id={`${movement.id}-title`}>{movement.title}</h2>}
+              <figure className="movement-cover">
+                <img src={movement.coverImage} alt={movement.coverAlt} />
+                <figcaption>{movement.number}・{movement.title}的樂章封面</figcaption>
+              </figure>
               {movement.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
               {movement.refrain && <blockquote><Music2 size={18} /><span>{movement.refrain}</span></blockquote>}
             </section>
