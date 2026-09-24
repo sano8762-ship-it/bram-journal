@@ -99,7 +99,7 @@ const movements: Movement[] = [
       "漢克馬上認出這種東西常在礦坑與幽暗地域出沒，並提醒我別用劈砍武器。他看了看自己的巨斧和手斧，表情立刻變得很有教育意義。我們很快明白，只有我們兩個，而且手上多是難以發揮作用的武器，現在硬打並不叫勇敢，只叫替果凍怪準備晚餐。",
       "於是我們慢慢後退。那怪物向前蠕動了一點，又回到祭壇上方，像是守著自己的獵場。我也在另一側發現一扇暗門，卡扣藏在矮人雕刻的紋路中。那裡肯定還有更多祕密，只是今天還不是解開它的時候。",
     ],
-    refrain: "副歌第二句：勇氣不是把斧頭揮向每一道黑影，而是知道何時帶著同伴回到火光裡。",
+    refrain: "副歌第二句：勇氣不是把斧頭揮向每一道黑影，\n而是知道何時帶著同伴回到火光裡。",
   },
   {
     id: "return",
@@ -172,6 +172,17 @@ export default function BramJournal() {
       window.removeEventListener("scroll", updateProgress);
       window.removeEventListener("resize", updateProgress);
     };
+  }, []);
+
+  useEffect(() => {
+    const followHash = () => {
+      const id = decodeURIComponent(window.location.hash.replace("#", ""));
+      if (!id) return;
+      requestAnimationFrame(() => document.getElementById(id)?.scrollIntoView({ block: "start" }));
+    };
+    followHash();
+    window.addEventListener("hashchange", followHash);
+    return () => window.removeEventListener("hashchange", followHash);
   }, []);
 
   useEffect(() => {

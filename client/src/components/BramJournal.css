@@ -100,7 +100,7 @@ h2 { margin: 0; color: #432f1e; font-family: var(--serif); font-size: clamp(24px
 .movement-cover figcaption { position: absolute; right: 12px; bottom: 9px; z-index: 1; max-width: calc(100% - 24px); padding: 4px 7px; color: #f8ead0; background: rgba(43,28,18,.68); font-size: 9px; letter-spacing: .08em; text-shadow: 0 1px 2px rgba(0,0,0,.4); }
 .movement > p, .final-line p { margin: 0 0 1.18em; font-family: var(--serif); font-size: 16px; line-height: 2.08; letter-spacing: .035em; text-wrap: pretty; }
 blockquote { display: flex; align-items: center; justify-content: center; gap: 11px; margin: 33px 5px 0; padding: 22px 24px; color: #6c321d; border-top: 1px solid rgba(157,62,39,.48); border-bottom: 1px solid rgba(157,62,39,.48); font-family: var(--serif); font-size: clamp(18px,2.5vw,22px); font-weight: 700; line-height: 1.72; text-align: center; text-wrap: pretty; }
-blockquote span { flex: 0 0 auto; color: var(--copper); }
+blockquote span { flex: 0 1 auto; min-width: 0; color: var(--copper); white-space: pre-line; }
 .final-line { margin-top: clamp(46px,7vw,70px); padding: 28px 8px 0; color: #653a21; border-top: 1px solid rgba(103,62,22,.36); text-align: center; }
 .final-line p:first-child { color: #6b321c; font-size: clamp(18px,2.5vw,22px); font-weight: 700; }
 .journal-notes { margin-top: 72px; padding-top: 31px; border-top: 1px solid rgba(103,62,22,.36); }
