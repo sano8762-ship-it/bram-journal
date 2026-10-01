@@ -173,7 +173,7 @@ const movements: Movement[] = [
     number: "11",
     title: "阿達布拉與臨時的門",
     cue: "第二次團務・風車屋的手藝",
-    coverImage: "/manus-storage/chapter-11-adabula-temporary-door_2b6b766e.png",
+    coverImage: "/manus-storage/chapter-11-adabula-temporary-door-corrected_ca255662.png",
     coverAlt: "阿達布拉在受損的風車屋內接待銅弦兄弟，漢克修門，布拉姆刺繡睡袋",
     paragraphs: [
       "獅身人面獸離開後，阿達布拉邀請我們進風車屋。她是住在安布拉奇山的草藥師，也是裳提亞、大地母親的信徒。她送給我和漢克各一瓶治療藥水，說以後若還需要，就再回來找她。",
