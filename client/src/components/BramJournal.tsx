@@ -308,7 +308,7 @@ const movements: Movement[] = [
     number: "21",
     title: "頭盔上的蝙蝠與走遠的晚餐",
     cue: "第三次團務・夜行的細碎節拍",
-    coverImage: "/manus-storage/chapter-21-bats-and-helmet_997e1bf2.png",
+    coverImage: "/manus-storage/chapter-21-vampire-bats-corrected_b00f51bf.png",
     coverAlt: "森林營火旁的漢克揮著手斧對付吸血蝙蝠，一隻蝙蝠停在頭盔上，布拉姆與文森特站在牛車旁",
     paragraphs: [
       "隔天，我們繼續沿森林邊緣前進。文森特看起來有些恍惚，像還沒有從前一晚的驚嚇中恢復。漢克覺得梟熊頭顱可能影響了牠；他原本想把頭顱帶回去做紀念，最後還是在紮營時把它丟到遠一點的地方。",
