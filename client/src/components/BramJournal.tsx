@@ -14,9 +14,10 @@ import {
 } from "lucide-react";
 import "./BramJournal.css";
 
-const bramPortrait = "/manus-storage/bram-tongxian-portrait_ac50e20c.png";
-const hankPortrait = "/manus-storage/hank-tongxian-portrait_a2af4f00.png";
-const themeMusic = "/manus-storage/bram-theme_00ac0eb2.mp3";
+const basePath = import.meta.env.BASE_URL;
+const bramPortrait = `${basePath}assets/bram-tongxian-portrait_ac50e20c.webp`;
+const hankPortrait = `${basePath}assets/hank-tongxian-portrait_a2af4f00.webp`;
+const themeMusic = `${basePath}assets/bram-theme_00ac0eb2.mp3`;
 
 type Movement = {
   id: string;
@@ -37,7 +38,7 @@ const movements: Movement[] = [
     number: "01",
     title: "凡達林與白龍的消息",
     cue: "前奏・期待中帶點酒意",
-    coverImage: "/manus-storage/chapter-01-vandarin_05f1d145.png",
+    coverImage: `${basePath}assets/chapter-01-vandarin_05f1d145.webp`,
     coverAlt: "暮色中的凡達林，布拉姆與漢克在公告欄前讀取白龍消息",
     paragraphs: [
       "今晚，石丘客棧的床比路斯坎到這裡的每一塊石頭都軟。漢克在另一頭已經打起鼾來，像一具工作過頭的風箱。這種聲音若放進風笛曲子裡，應該能做很好的低音部。我把風笛靠在床邊，決定把今天記下來。畢竟，一段傳說若不立刻寫進歌裡，明天就可能只剩下酒館裡一句被人記錯的笑話。",
@@ -52,7 +53,7 @@ const movements: Movement[] = [
     number: "02",
     title: "兩雙短腿往西南方走",
     cue: "第一節・快板，踩著碎石前進",
-    coverImage: "/manus-storage/chapter-02-southwest-road_59e663f2.png",
+    coverImage: `${basePath}assets/chapter-02-southwest-road_59e663f2.webp`,
     coverAlt: "布拉姆與漢克沿著碎石山路往西南方行走，遠處有山羊",
     paragraphs: [
       "我們徒步離開凡達林。漢克問附近有沒有能讓矮人騎的大山羊，最好還得長著很大的角。我很支持這個想法。風笛、麥酒、巨角山羊，這三樣東西放在一起，任何旅途都會立刻變好。可惜當地只有普通山羊，沒有足以承載我們兩兄弟豪情的那一種。",
@@ -65,7 +66,7 @@ const movements: Movement[] = [
     number: "03",
     title: "燒毀的聚落與探勘者",
     cue: "第二節・中板，峽谷裡的回音",
-    coverImage: "/manus-storage/chapter-03-burned-settlement_4804e546.png",
+    coverImage: `${basePath}assets/chapter-03-burned-settlement_4804e546.webp`,
     coverAlt: "峽谷深處的燒毀矮人聚落與探勘者營火",
     paragraphs: [
       "挖掘場坐落在峽谷深處。黑色石牆上掛著殘破的門，門後的聚落已經安靜太久。燒成焦炭的屋架、被雪崩掩過又重新清出的石基、堆滿瓦礫的石井，都讓人看得出這裡曾經有人生活，也曾經被某種可怕的事突然打斷。",
@@ -78,7 +79,7 @@ const movements: Movement[] = [
     number: "04",
     title: "阿巴索的神殿",
     cue: "間奏・低音部不祥地響起",
-    coverImage: "/manus-storage/chapter-04-abathor-temple_26786947.png",
+    coverImage: `${basePath}assets/chapter-04-abathor-temple_26786947.webp`,
     coverAlt: "鑿入峽谷石壁的阿巴索古老神殿入口與兩尊矮人石像",
     paragraphs: [
       "聚落後方的神殿鑿在峽谷石壁裡。門邊立著兩尊矮人石像，臉上掛著不該出現在同胞臉上的笑容。我一看就覺得不對。漢克也警戒起來，努力想起在酒館、手稿和舊歌謠中聽過的名字。",
@@ -91,7 +92,7 @@ const movements: Movement[] = [
     number: "05",
     title: "祭壇上方的果凍怪",
     cue: "第三節・不協和，所有人放低聲音",
-    coverImage: "/manus-storage/chapter-05-white-jelly_ed1f81a1.png",
+    coverImage: `${basePath}assets/chapter-05-white-jelly_ed1f81a1.webp`,
     coverAlt: "白色果凍怪倒掛在黑暗神殿祭壇上方，兩名矮人悄悄後退",
     paragraphs: [
       "神殿裡沒有光。對矮人來說，這不算什麼問題，但黑暗裡的安靜總會讓風笛手的手指有點發癢。我忍住了，因為漢克已經用那種「你要是現在吹，我就把風笛塞進你背包最底下」的眼神看著我。",
@@ -106,7 +107,7 @@ const movements: Movement[] = [
     number: "06",
     title: "撤退不是失去旋律",
     cue: "第四節・回到火光裡",
-    coverImage: "/manus-storage/chapter-06-retreat_38a87302.png",
+    coverImage: `${basePath}assets/chapter-06-retreat_38a87302.webp`,
     coverAlt: "銅弦兄弟帶著兩名矮人探勘者走回凡達林的火光",
     paragraphs: [
       "我們回到達茲林與諾布斯身邊，如實告訴他們神殿裡有什麼。達茲林很失望，諾布斯更不甘心。他們爭吵起來，怪誰要來挖神殿，怪誰耽誤了找礦脈，也怪那團果凍壞了事情。",
@@ -119,7 +120,7 @@ const movements: Movement[] = [
     number: "07",
     title: "五十枚金幣與石丘客棧",
     cue: "尾奏・金幣、香腸與白噪音",
-    coverImage: "/manus-storage/chapter-07-inn-and-coins_9e5c8191.png",
+    coverImage: `${basePath}assets/chapter-07-inn-and-coins_9e5c8191.webp`,
     coverAlt: "石丘客棧的餐桌，布拉姆吃著香腸吹風笛，漢克帶著金幣回來",
     paragraphs: [
       "回到凡達林後，漢克先把一枚金幣交到我手裡，說那是我們兩個人的房費。這是很實際的兄弟情誼：不必多說，先把門打開，先讓今晚有地方睡。我拿那枚金幣開好了房間，接著花一枚銀幣買自己的晚餐——腊腸、肉餅與麥酒。至於漢克的那一份？他還沒在晚餐前給我錢，所以我沒有替他點。我一邊吃，一邊吹著風笛，讓旋律先替我把這頓飯記下來。",
@@ -133,7 +134,7 @@ const movements: Movement[] = [
     number: "08",
     title: "仍候遠行者叩響",
     cue: "尾聲・留下一個未解的音",
-    coverImage: "/manus-storage/chapter-08-sleeping-anvil-gate_3e6cbb82.png",
+    coverImage: `${basePath}assets/chapter-08-sleeping-anvil-gate_3e6cbb82.webp`,
     coverAlt: "雪山陰影下的古老鐵砧之門，布拉姆帶著風笛站在門前",
     paragraphs: [
       "「鐵砧沉睡之門，仍候遠行者叩響。」",
@@ -146,7 +147,7 @@ const movements: Movement[] = [
     number: "09",
     title: "早餐、硬麵包與燻肉",
     cue: "第二次團務・清晨的第一個聲部",
-    coverImage: "/manus-storage/chapter-09-breakfast-smoked-meat_1ebd228b.png",
+    coverImage: `${basePath}assets/chapter-09-breakfast-smoked-meat_1ebd228b.webp`,
     coverAlt: "石丘客棧的早餐桌，布拉姆與漢克面前放著硬麵包、燻肉與一大袋肉",
     paragraphs: [
       "清晨，我和漢克在石丘客棧醒來。前一晚從礦坑帶回來的疲憊還掛在肩膀上，但早餐的香味比疲憊更有說服力。我們去找艾爾莎，她端出硬得像石頭的大麥麵包、燻肉、燻香腸，還有一種適合泡著吃的濃稠飲品。",
@@ -159,7 +160,7 @@ const movements: Movement[] = [
     number: "10",
     title: "安布拉奇山上的獅身人面獸",
     cue: "第二次團務・山風與尾刺",
-    coverImage: "/manus-storage/chapter-10-sphinx-windmill_8af97dc0.png",
+    coverImage: `${basePath}assets/chapter-10-sphinx-windmill_8af97dc0.webp`,
     coverAlt: "風車屋前的獅身人面獸伸手搶燻肉，漢克準備揮斧，布拉姆抬手談判",
     paragraphs: [
       "我們沿著凡達林後方的小山丘往上走。接近山頂時，風車屋傳來一陣又一陣撞擊聲。一名女子從二樓探出身來求救；屋外，一隻長著翅膀、尾巴帶刺的巨大怪物正把自己撞在石磚上。",
@@ -173,7 +174,7 @@ const movements: Movement[] = [
     number: "11",
     title: "阿達布拉與臨時的門",
     cue: "第二次團務・風車屋的手藝",
-    coverImage: "/manus-storage/chapter-11-adabula-temporary-door-corrected_ca255662.png",
+    coverImage: `${basePath}assets/chapter-11-adabula-temporary-door-corrected_ca255662.webp`,
     coverAlt: "阿達布拉在受損的風車屋內接待銅弦兄弟，漢克修門，布拉姆刺繡睡袋",
     paragraphs: [
       "獅身人面獸離開後，阿達布拉邀請我們進風車屋。她是住在安布拉奇山的草藥師，也是裳提亞、大地母親的信徒。她送給我和漢克各一瓶治療藥水，說以後若還需要，就再回來找她。",
@@ -186,7 +187,7 @@ const movements: Movement[] = [
     number: "12",
     title: "黑麥酒與一扇壞掉的房門",
     cue: "第二次團務・醉意漸強",
-    coverImage: "/manus-storage/chapter-12-black-rye-tavern_fce84a82.png",
+    coverImage: `${basePath}assets/chapter-12-black-rye-tavern_fce84a82.webp`,
     coverAlt: "石丘客棧裡布拉姆站在桌上吹風笛，漢克拖著醉倒的矮人走向壞掉的房門",
     paragraphs: [
       "回到凡達林後，我們先從哈賓・韋斯特的門縫裡領到一疊金幣，也確認矮人探勘者的遺跡仍然等著有人處理。接著回到石丘客棧，艾爾莎確認阿達布拉平安，便從廚房搬出一桶珍藏黑麥酒，說今天心情很好，請我們喝。",
@@ -199,7 +200,7 @@ const movements: Movement[] = [
     number: "13",
     title: "黑曜石、公告與新的方向",
     cue: "第二次團務・長休後的晨光",
-    coverImage: "/manus-storage/chapter-13-obsidian-shrine_b1ab64e0.png",
+    coverImage: `${basePath}assets/chapter-13-obsidian-shrine_b1ab64e0.webp`,
     coverAlt: "布拉姆在凡達林的泰摩拉神社屋頂掛回黑曜石，漢克在一旁整理裝備",
     paragraphs: [
       "長休之後，我和漢克都覺得身體比前一天更有力氣。漢克去了獅盾商會，帶回一柄新的巨錘；我去了泰摩拉神社附近，找到一顆合適的黑曜石，把它掛回神社屋頂。石頭沒有自己唱歌告訴我來歷，所以我只記下我確實做過的事。",
@@ -212,7 +213,7 @@ const movements: Movement[] = [
     number: "14",
     title: "特里博爾小徑與文森特的速度",
     cue: "第二次團務・牛車快板",
-    coverImage: "/manus-storage/bram-cart-cow-02_fefd26d6.png",
+    coverImage: `${basePath}assets/bram-cart-cow-02_fefd26d6.webp`,
     coverAlt: "布拉姆與漢克駕著母牛文森特拉著補給牛車，在山路上狂奔",
     paragraphs: [
       "我一開始負責駕車，離開凡達林沒多久就把方向拐歪了。漢克接手後也沒有立刻把事情完全救回來，我們在岔路附近繞了一段路。這不能算迷路，只能算是對附近地形進行比較積極的研究。",
@@ -225,7 +226,7 @@ const movements: Movement[] = [
     number: "15",
     title: "佩圖尼亞與被燒毀的牧場",
     cue: "第二次團務・牛鈴在遠方響起",
-    coverImage: "/manus-storage/chapter-15-petunia-ranch_3987899d.png",
+    coverImage: `${basePath}assets/chapter-15-petunia-ranch_3987899d.webp`,
     coverAlt: "文森特在被燒毀的牧場找到佩圖尼亞，銅弦兄弟站在牛車旁",
     paragraphs: [
       "我們在康尼貝里找到一棟還沒有完全倒塌的房子借宿。第二天出發後，文森特帶著我們往奶油骷髏牧場走。牠有自己的事情要做：找到牠的公牛同伴佩圖尼亞。",
@@ -238,7 +239,7 @@ const movements: Movement[] = [
     number: "16",
     title: "風笛招來獸人，牧場迎回主人",
     cue: "第二次團務・只要火光沒熄",
-    coverImage: "/manus-storage/chapter-16-orc-rescue-mithril_51bb73cd.png",
+    coverImage: `${basePath}assets/chapter-16-orc-rescue-mithril_51bb73cd.webp`,
     coverAlt: "銅弦兄弟在牧場與獸人交戰，阿方索從地下室獲救，兩頭牛站在後方",
     paragraphs: [
       "我在農場吹起風笛。這本身沒有問題；風笛是樂器，是我身為吟遊詩人的一部分，也是我宣布「布拉姆・銅弦已經抵達」的方式。問題是，農舍裡剛好有一群獸人在吃肉喝酒。",
@@ -255,7 +256,7 @@ const movements: Movement[] = [
     number: "17",
     title: "阿方索的奶油骷髏送別",
     cue: "第三次團務・牧場晨間鼓點",
-    coverImage: "/manus-storage/chapter-17-butter-skull-farewell_812170f7.png",
+    coverImage: `${basePath}assets/chapter-17-butter-skull-farewell_812170f7.webp`,
     coverAlt: "阿方索在牧場門口拋出奶油骷髏，布拉姆、漢克與文森特站在牛車旁",
     paragraphs: [
       "我們在奶油骷髏牧場睡了一晚。漢克睡得很好；他白天面對過獸人，大概已經累到就算有巨龍在旁邊打鼾也不會醒。至於我，我認為牧場的夜晚需要一點音樂，所以在外面唱歌，也吹了風笛。牛在附近活動，風笛在夜裡迴盪，整體來說很有牧場氣氛。",
@@ -268,7 +269,7 @@ const movements: Movement[] = [
     number: "18",
     title: "把地圖轉過來的長路",
     cue: "第三次團務・文森特領著慢板",
-    coverImage: "/manus-storage/chapter-18-long-road-vincent_6539792b.png",
+    coverImage: `${basePath}assets/chapter-18-long-road-vincent_6539792b.webp`,
     coverAlt: "文森特拉著滿載補給的牛車，布拉姆拿著地圖，漢克指向繞過森林的長路",
     paragraphs: [
       "我們叫醒文森特，準備重新上路。漢克重新看了一次地圖，發現方向看反了。這不是迷路；這是我們沿原路返回，改往長路的方向前進，決定繞過整個森林。聽起來比較像計畫，就算一開始確實是走錯了方向。",
@@ -281,7 +282,7 @@ const movements: Movement[] = [
     number: "19",
     title: "文森特借給我們的牛奶",
     cue: "第三次團務・牛鈴與營火",
-    coverImage: "/manus-storage/chapter-19-vincent-milk-camp_5e298152.png",
+    coverImage: `${basePath}assets/chapter-19-vincent-milk-camp_5e298152.webp`,
     coverAlt: "漢克在營火旁溫柔地替文森特擠奶，布拉姆抱著風笛坐在牛車旁",
     paragraphs: [
       "漢克發現水袋已經喝完了。這是很實際的問題：牛車上的水有限，食物也不是無限的，而我們身邊剛好有一頭母牛。於是漢克決定向文森特借一點牛奶。",
@@ -294,7 +295,7 @@ const movements: Movement[] = [
     number: "20",
     title: "梟熊與漢克斷頭台",
     cue: "第三次團務・夜襲的不協和音",
-    coverImage: "/manus-storage/chapter-20-owlbear-guillotine_9e103371.png",
+    coverImage: `${basePath}assets/chapter-20-owlbear-guillotine_9e103371.webp`,
     coverAlt: "月光下的營地，漢克揮舞巨斧面對梟熊，布拉姆與文森特在牛車旁",
     paragraphs: [
       "深夜時，漢克獨自在營火與牛車附近守夜。我睡在牛車上，風笛抱在懷裡，沒有注意到森林裡有東西靠近。那是一隻梟熊；牠從漢克背後撲出來，把他打翻在地，還想用鳥喙攻擊。",
@@ -308,7 +309,7 @@ const movements: Movement[] = [
     number: "21",
     title: "頭盔上的蝙蝠與走遠的晚餐",
     cue: "第三次團務・夜行的細碎節拍",
-    coverImage: "/manus-storage/chapter-21-vampire-bats-corrected_b00f51bf.png",
+    coverImage: `${basePath}assets/chapter-21-vampire-bats-corrected_b00f51bf.webp`,
     coverAlt: "森林營火旁的漢克揮著手斧對付吸血蝙蝠，一隻蝙蝠停在頭盔上，布拉姆與文森特站在牛車旁",
     paragraphs: [
       "隔天，我們繼續沿森林邊緣前進。文森特看起來有些恍惚，像還沒有從前一晚的驚嚇中恢復。漢克覺得梟熊頭顱可能影響了牠；他原本想把頭顱帶回去做紀念，最後還是在紮營時把它丟到遠一點的地方。",
@@ -322,7 +323,7 @@ const movements: Movement[] = [
     number: "22",
     title: "閃電野豬與石頭墓碑",
     cue: "第三次團務・森林裡的紅光",
-    coverImage: "/manus-storage/chapter-22-lightning-boar-memorial-corrected_b7fe11a6.png",
+    coverImage: `${basePath}assets/chapter-22-lightning-boar-memorial-corrected_b7fe11a6.webp`,
     coverAlt: "布拉姆與漢克在燒焦的森林空地裡為半獸人堆起石墓，墓上掛著野豬獠牙飾品",
     paragraphs: [
       "進入沿絕冬河延伸的森林後，我們在空地遇到一頭野豬。牠站在樹下看著我們，沒有立刻逃跑。食物不夠，漢克認為牠可能是晚餐；但他先仔細看了看牠身上有沒有不尋常的紋路，因為若那是一名變成野豬的人，我們可不想把會說話的人當成晚餐。",
@@ -336,7 +337,7 @@ const movements: Movement[] = [
     number: "23",
     title: "空帳篷與地下的巨螯",
     cue: "第三次團務・河畔的重低音",
-    coverImage: "/manus-storage/chapter-23-ankheg-lumber-camp_ad30a55e.png",
+    coverImage: `${basePath}assets/chapter-23-ankheg-lumber-camp_ad30a55e.webp`,
     coverAlt: "伐木營地裡的安克赫格從地下鑽出，漢克舉起巨錘，布拉姆在辦公室外抱著風笛",
     paragraphs: [
       "我們沿著絕冬河走了一段時間，終於看見伐木營地。那裡有帳篷、靠近碼頭的小木屋、原木堆放區和幾間拆掉的舊木屋；但營地只剩煙囪與地基，沒有工人，也沒有伐木聲。空酒桶和空蕩蕩的車留在原處，像是整座營地被人把靈魂拿走了。",
@@ -350,7 +351,7 @@ const movements: Movement[] = [
     number: "24",
     title: "蒂博說實話，牛車踏上返程",
     cue: "第三次團務・補給與返程的尾聲",
-    coverImage: "/manus-storage/chapter-24-thebo-supplies-return_4cb1341c.png",
+    coverImage: `${basePath}assets/chapter-24-thebo-supplies-return_4cb1341c.webp`,
     coverAlt: "漢克把蒂博・韋斯特扶上裝滿補給的牛車，布拉姆與文森特在河畔伐木營地準備返程",
     paragraphs: [
       "安克赫格倒下後，漢克踹開營地辦公室的門。門板和一部分桌子一起飛出去，躲在門後的人連著桌子滑到房間另一側。這種開門方式很有效，但我不建議拿來對付普通的門，因為普通門通常沒有安克赫格可以抵銷費用。",
